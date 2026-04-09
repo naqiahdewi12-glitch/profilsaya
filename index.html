@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profil Mahasiswa Informatika</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #191852;
+      color: #333;
+    }
+    header {
+      background-color: #ffffff;
+      color: rgba(9, 33, 113, 0.55);
+      text-align: center;
+      padding: 45px 0;
+    }
+    header h1 {
+      margin: 0;
+    }
+    header p {
+      margin: 5px 0 0 0;
+      font-style: italic;
+      opacity: 0.9;
+    }
+    nav {
+      background-color: #1a3b60;
+      padding: 10px 0;
+      text-align: center;
+    }
+    nav a {
+      color: #e0e0e0;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ffffff;
+      text-shadow: 0 0 2px rgba(238, 232, 232, 0.5);
+    }
+    .container {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+    section {
+      margin-bottom: 40px;
+      padding: 20px;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #0a2e52;
+      border-bottom: 2px solid #e0e0e0;
+      padding-bottom: 5px;
+    }
+    .highlight {
+      background-color: #e0e0e0;
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: #0a2e52;
+      font-weight: bold;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    ul li {
+      margin-bottom: 8px;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 8px;
+      margin-top: 10px;
+      border: 1px solid #e0e0e0;
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      color: #0a2e52;
+    }
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+      background-color: #fbfbfb;
+    }
+    .form-group button {
+      background-color: #0a2e52;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .form-group button:hover {
+      background-color: #1a3b60;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><span class="highlight">WELCOME TO MY WEBSITE</span></h1>
+    <p>Belajar, Berkarya, Berkembang</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#profil">Profil</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <div class="container">
+    <!-- Section Home -->
+    <section id="home">
+      <h2> Introduction</h2>
+      <p>
+        Halo, saya mahasiswa program studi <span class="highlight">Teknik Informatika</span> yang sedang berusaha 
+        mengembangkan kemampuan di bidang pemrograman dan pengembangan perangkat lunak. 
+        Di sini Anda bisa melihat sedikit tentang siapa saya dan apa yang saya kerjakan.
+      </p>
+
+      <h3>Apa yang saya pelajari</h3>
+      <ul>
+        <li>Pemrograman <span class="highlight">Java</span> dan <span class="highlight">Python</span></li>
+        <li>Dasar‑dasar <span class="highlight">Machine Learning</span></li>
+        <li>Pembuatan aplikasi web dan database</li>
+      </ul>
+
+      
+    </section>
+
+    <!-- Section Profil -->
+    <section id="profil">
+      <h2> About Me</h2>
+      <div>
+        <p>
+          Nama saya <span class="highlight">Mudmainah Qolbi</span>, saat ini sedang menempuh pendidikan di Fakultas Teknik Prodi Informatika 
+          di Universitas Sarjanawiyata Tamansiswa. Saya tertarik pada bidang <span style="color: #0a2e52; font-weight: bold;">software development</span> dan 
+          <span style="color: #0a2e52; font-weight: bold;">sistem informasi</span>.
+        </p>
+
+        <h3>Keahlian singkat</h3>
+        <ul>
+          <li><span class="highlight">Pemrograman Java</span> – pembuatan aplikasi berbasis objek</li>
+          <li><span class="highlight">Pemrograman web dasar</span> – HTML, CSS, sedikit JavaScript</li>
+          <li>Analisis kebutuhan sistem dan pembuatan diagram UML</li>
+          <li>Belajar <span class="highlight">machine learning</span> untuk studi kasus akademik</li>
+        </ul>
+
+        <h3>Foto saya</h3>
+        <img src="foto_mahasiswa.jpeg" alt="foto_mahasiswa.jpeg"
+     style="width: 150px; height: auto; border-radius: 8px;">
+      </div>
+    </section>
+
+    <!-- Section Kontak -->
+    <section id="kontak">
+      <h2> Contact Me</h2>
+      <p>
+        Jika kamu ingin menghubungi atau bekerja sama dalam proyek kecil, silakan isi form di bawah.
+      </p>
+
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="nama">Nama Lengkap</label>
+          <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="subjek">Subjek</label>
+          <input type="text" id="subjek" name="subjek" placeholder="Topik pesan">
+        </div>
+
+        <div class="form-group">
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan atau pertanyaan Anda..." required></textarea>
+        </div>
+
+        <div class="form-group">
+          <button type="submit">Kirim Pesan</button>
+        </div>
+      </form>
+
+      <p>
+        Atau kamu bisa langsung menghubungi saya melalui 
+        <a href="mailto:mudmainah@example.com">email</a> atau media sosial seperti 
+        <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>.
+      </p>
+    </section>
+  </div>
+
+</body>
+</html>
